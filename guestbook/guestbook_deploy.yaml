@@ -14,7 +14,7 @@ spec:
         app: guestbook
     spec:
       containers:
-      - image: yu3papa/cicd_guestbook:20260522080040_8
+      - image: yu3papa/cicd_guestbook:20260522080145_9
         name: sb-guestbook
         envFrom:
         - configMapRef:
